@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emoji Souls</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "./lib/three.module.js" } }
+</script>
+</head>
+<body>
+<div id="game-container"></div>
+
+<!-- ============ HUD ============ -->
+<div id="hud" class="hidden">
+  <div id="hud-topleft">
+    <div class="bar-wrap"><div id="hp-bar" class="bar hp"></div></div>
+    <div class="bar-wrap stamina"><div id="stamina-bar" class="bar st"></div></div>
+    <div id="estus-row"></div>
+  </div>
+  <div id="sigils"></div>
+  <div id="weapon-bar"></div>
+  <div id="boss-bar-wrap" class="hidden">
+    <div id="boss-name"></div>
+    <div class="boss-bar-outer"><div id="boss-bar" class="bar boss"></div></div>
+  </div>
+  <div id="interact-prompt" class="hidden"><span class="key">E</span><span id="interact-text"></span></div>
+  <div id="center-msg" class="hidden"></div>
+  <div id="lore-box" class="hidden"><div id="lore-text"></div><div class="lore-hint">E — close</div></div>
+  <div id="clock-icon">☀️</div>
+</div>
+
+<!-- ============ Big banners ============ -->
+<div id="banner" class="hidden"><div id="banner-text"></div><div id="banner-sub"></div></div>
+<div id="fade-overlay"></div>
+<div id="vignette"></div>
+<div id="damage-flash"></div>
+
+<!-- ============ Main menu ============ -->
+<div id="menu">
+  <div id="menu-inner">
+    <div id="menu-emblem">⚔️</div>
+    <h1>EMOJI&nbsp;SOULS</h1>
+    <div id="menu-sub">the Meadow of Fading Light</div>
+    <button id="btn-start">BEGIN JOURNEY</button>
+    <div id="menu-controls">
+      <div><span class="key">WASD</span> move &nbsp; <span class="key">Shift</span> run &nbsp; <span class="key">Space</span> roll</div>
+      <div><span class="key">LMB</span> light attack &nbsp; <span class="key">RMB</span> heavy attack</div>
+      <div><span class="key">F</span> heal &nbsp; <span class="key">E</span> interact &nbsp; <span class="key">1 2 3</span>/<span class="key">wheel</span> weapons</div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
